@@ -1,0 +1,8 @@
+kit/
+__pycache__/
+transcripts-*.tar.gz
+muse-usage.jsonl
+bundle*.json
+bundle*.err
+check.json
+check.err
